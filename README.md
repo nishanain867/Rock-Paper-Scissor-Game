@@ -1,10 +1,10 @@
-Rock Paper Scissors Game
+# **Rock Paper Scissors Game**
 
-About the Project
+## **About the Project**
 
 This is a simple console-based Rock Paper Scissors Game developed using Java. The user plays against the computer by choosing Rock, Paper, or Scissors. The computer randomly generates its choice, and the program compares both choices to decide the winner.
 
-Features
+## **Features**
 
 - User can choose between Rock, Paper, and Scissors.
 - Computer generates a random choice.
@@ -12,7 +12,7 @@ Features
 - Allows users to play multiple rounds.
 - Asks the user whether they want to play again or exit the game.
 
-Technologies Used
+## **Technologies Used**
 
 - Java
 - Scanner Class – For taking user input.
@@ -20,6 +20,6 @@ Technologies Used
 - Loops – To allow multiple rounds.
 - Conditional Statements – To decide the winner.
 
- Learning Outcomes
+ ## **Learning Outcomes**
 
 Through this project, I practised Java fundamentals, user input handling, random number generation, loops, and conditional statements.
